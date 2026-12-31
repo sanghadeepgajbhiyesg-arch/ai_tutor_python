@@ -13,6 +13,28 @@ PyTutor is a beginner-focused Python learning prototype. It offers short lessons
 - Browser-based progress persistence
 - Optional Google Sheets progress sync through Google Apps Script
 
+## Screenshots
+
+### Home - Light Appearance
+
+![PyTutor home page in light appearance](public/screenshots/home-light.png)
+
+### Variables Learning Mode
+
+![PyTutor variables lesson with tutor chat](public/screenshots/learn-variables.png)
+
+### Practice Mode
+
+![PyTutor practice question with feedback](public/screenshots/practice-mode.png)
+
+### Knowledge Check
+
+![PyTutor quiz knowledge check](public/screenshots/knowledge-check.png)
+
+### Home - Dark Appearance
+
+![PyTutor home page in dark appearance with theme menu](public/screenshots/home-dark-theme.png)
+
 ## Run locally
 
 Requirements: Node.js and npm. Dependency manifests are intentionally not included in this repository, so install the app's packages explicitly:
