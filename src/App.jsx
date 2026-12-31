@@ -32,7 +32,7 @@ const lessons = {
     example: 'for number in range(1, 4):\n    print(number)',
     tip: 'range(1, 4) produces 1, 2, and 3.',
     challenge: 'Write a for loop that repeats three times.',
-    answerPattern: /^for\s+i\s+in\s+range\(\s*3\s*\):?$/i,
+    answerPattern: /^for\s+[a-z_]\w*\s+in\s+range\(\s*3\s*\)\s*:?$/i,
   },
   'Functions': {
     title: 'Functions',
@@ -40,7 +40,7 @@ const lessons = {
     example: 'def greet(name):\n    return "Hello " + name\n\nprint(greet("Sam"))',
     tip: 'Parameters receive input; a return statement sends a result back.',
     challenge: 'Start a function named greet.',
-    answerPattern: /^def\s+greet\s*\(\s*\)\s*:?$/i,
+    answerPattern: /^def\s+greet\s*\(\s*(?:[a-z_]\w*(?:\s*,\s*[a-z_]\w*)*)?\s*\)\s*:?$/i,
   },
   'Strings': {
     title: 'Strings',
@@ -662,7 +662,7 @@ function ChatPanel({ messages, input, setInput, sendMessage, isTyping }) {
       </div>
       <div className="chat-input">
         <input value={input} onChange={(event) => setInput(event.target.value)} onKeyDown={(event) => event.key === 'Enter' && sendMessage()} placeholder="Ask a Python question…" />
-        <button aria-label="Send message" onClick={sendMessage}>↑</button>
+        <button aria-label="Send message" onClick={() => sendMessage()}>↑</button>
       </div>
     </section>
   )
